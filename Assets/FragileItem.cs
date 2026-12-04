@@ -33,4 +33,17 @@ public class FragileItem : MonoBehaviour
             }
         }
     }
+
+    public void AtivarBomba()
+    {
+        if (!isActive)
+        {
+            Invoke(nameof(ArmarBomba), 0.25f);
+        }
+    }
+
+    private void ArmarBomba()
+    {
+        isActive = true;
+    }
 }

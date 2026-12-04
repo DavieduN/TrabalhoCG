@@ -55,7 +55,7 @@ public class GameManager : MonoBehaviour
             tempoTotalJogo += Time.deltaTime;
         }
 
-        if (Input.GetKeyDown(KeyCode.G))
+        if (Input.GetKeyDown(KeyCode.K))
         {
             Debug.Log("Jogador forçou o respawn!");
             Morrer(); // Reaproveita toda a lógica que já criamos!
